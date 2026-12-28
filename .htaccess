@@ -1,0 +1,50 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Old department.php URL -> department folder
+  RewriteCond %{REQUEST_URI} ^(.*/)?department\.php$ [NC]
+  RewriteRule ^department\.php$ %1department/ [R=301,L]
+
+  # /department -> /department/
+  RewriteCond %{REQUEST_URI} ^(.*/)?department$ [NC]
+  RewriteRule ^department$ %1department/ [R=301,L]
+
+  # Hide index.php in department folder
+  RewriteCond %{REQUEST_URI} ^(.*/)?department/index\.php$ [NC]
+  RewriteRule ^department/index\.php$ %1department/ [R=301,L]
+
+  # /employee -> /employee/
+  RewriteCond %{REQUEST_URI} ^(.*/)?employee$ [NC]
+  RewriteRule ^employee$ %1employee/ [R=301,L]
+
+  # Hide index.php in employee folder
+  RewriteCond %{REQUEST_URI} ^(.*/)?employee/index\.php$ [NC]
+  RewriteRule ^employee/index\.php$ %1employee/ [R=301,L]
+
+  # /certificate -> /certificate/
+  RewriteCond %{REQUEST_URI} ^(.*/)?certificate$ [NC]
+  RewriteRule ^certificate$ %1certificate/ [R=301,L]
+
+  # Hide index.php in certificate folder
+  RewriteCond %{REQUEST_URI} ^(.*/)?certificate/index\.php$ [NC]
+  RewriteRule ^certificate/index\.php$ %1certificate/ [R=301,L]
+
+  # /role -> /role/
+  RewriteCond %{REQUEST_URI} ^(.*/)?role$ [NC]
+  RewriteRule ^role$ %1role/ [R=301,L]
+
+  # Hide index.php in role folder
+  RewriteCond %{REQUEST_URI} ^(.*/)?role/index\.php$ [NC]
+  RewriteRule ^role/index\.php$ %1role/ [R=301,L]
+
+  # /profile -> /profile/
+  RewriteCond %{REQUEST_URI} ^(.*/)?profile$ [NC]
+  RewriteRule ^profile$ %1profile/ [R=301,L]
+
+  # Hide index.php in profile folder
+  RewriteCond %{REQUEST_URI} ^(.*/)?profile/index\.php$ [NC]
+  RewriteRule ^profile/index\.php$ %1profile/ [R=301,L]
+</IfModule>

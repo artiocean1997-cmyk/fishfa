@@ -1,0 +1,95 @@
+<?php
+
+if (!isset($conn) || !$conn) {
+    require_once __DIR__ . '/config.php';
+}
+
+
+/**
+ * Execute SELECT query
+ */
+function db_query($sql)
+{
+    global $conn;
+
+    $result = mysqli_query($conn, $sql);
+
+    if (!$result) {
+        die("Database Query Error: " . mysqli_error($conn));
+    }
+
+    return $result;
+}
+
+
+/**
+ * Get single row
+ */
+function db_row($sql)
+{
+    $result = db_query($sql);
+
+    return mysqli_fetch_assoc($result);
+}
+
+
+/**
+ * Get multiple rows
+ */
+function db_rows($sql)
+{
+    $result = db_query($sql);
+
+    $rows = [];
+
+    while ($row = mysqli_fetch_assoc($result)) {
+        $rows[] = $row;
+    }
+
+    return $rows;
+}
+
+/**
+ * Last inserted ID
+ */
+function db_insert_id()
+{
+    global $conn;
+
+    return mysqli_insert_id($conn);
+}
+
+
+/**
+ * Escape string
+ */
+function db_escape($value)
+{
+    global $conn;
+
+    return mysqli_real_escape_string($conn, $value);
+}
+
+/**
+ * Certificate status map
+ */
+function certificate_status_list()
+{
+    return [
+        0 => 'Pending',
+        1 => 'Approved',
+        2 => 'Applying',
+        3 => 'Reject',
+    ];
+}
+
+/**
+ * Get certificate status label by code
+ */
+function certificate_status_text($status)
+{
+    $list = certificate_status_list();
+    $code = (int) $status;
+
+    return $list[$code] ?? 'Pending';
+}
