@@ -22,7 +22,7 @@ if (!access_is_admin() && !permission_can('role', 'view')) {
 
 company_setting_ensure_schema();
 
-$projectName = trim((string) ($_POST['project_name'] ?? ''));
+$projectName = ucwords(trim((string) ($_POST['project_name'] ?? '')));
 $phoneNumber = trim((string) ($_POST['phone_number'] ?? ''));
 $expireDaysRaw = trim((string) ($_POST['expire_reminder_days'] ?? ''));
 $smtpHost = trim((string) ($_POST['smtp_host'] ?? ''));

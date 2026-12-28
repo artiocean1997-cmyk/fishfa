@@ -116,7 +116,7 @@ if ($action !== 'add' && $action !== 'update' && $action !== 'save') {
 }
 
 $id = (int) ($_POST['id'] ?? 0);
-$name = trim($_POST['name'] ?? '');
+$name = ucwords(trim($_POST['name'] ?? ''));
 
 if ($id > 0) {
     require_permission_json('department', 'edit');

@@ -129,7 +129,7 @@ $roleId = (int) ($_POST['role_id'] ?? 0);
 $parentId = access_is_admin()
     ? (int) ($_POST['parent_id'] ?? 0)
     : access_current_user_id();
-$name = trim($_POST['name'] ?? '');
+$name = ucwords(trim($_POST['name'] ?? ''));
 $email = trim($_POST['email'] ?? '');
 $username = trim($_POST['username'] ?? '');
 $password = (string) ($_POST['password'] ?? '');

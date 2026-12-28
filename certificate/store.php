@@ -42,7 +42,7 @@ if ($action === 'renew') {
 
     access_require_certificate_json($existing);
 
-    $newName = trim((string) ($_POST['name'] ?? ''));
+    $newName = ucwords(trim((string) ($_POST['name'] ?? '')));
     $newExpiry = certificate_parse_date($_POST['expiry_date'] ?? '');
     $newEmployeesRaw = trim((string) ($_POST['number_of_employees'] ?? ''));
 
@@ -260,7 +260,7 @@ $id = (int) ($_POST['id'] ?? 0);
 $departmentId = access_is_admin()
     ? (int) ($_POST['department_id'] ?? 0)
     : (int) (access_current_profile()['department_id'] ?? 0);
-$name = trim($_POST['name'] ?? '');
+$name = ucwords(trim($_POST['name'] ?? ''));
 $certificateDate = certificate_parse_date($_POST['certificate_date'] ?? '');
 $expiryDate = certificate_parse_date($_POST['expiry_date'] ?? '');
 $employeesRaw = trim((string) ($_POST['number_of_employees'] ?? ''));
