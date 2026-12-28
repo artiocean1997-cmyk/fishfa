@@ -6,7 +6,7 @@ if (session_status() === PHP_SESSION_NONE) {
 error_reporting(E_ALL);
 
 // Application
-define('APP_NAME', 'Fishpa Certificate');
+define('APP_NAME', 'Fishfa Certificate');
 define('BASE_PATH', dirname(__DIR__));
 
 // Check if running on localhost / local environment

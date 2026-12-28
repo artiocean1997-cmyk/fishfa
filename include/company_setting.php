@@ -119,5 +119,5 @@ function company_setting_active_project_name()
     $setting = company_setting_get();
     $name = trim((string) ($setting['project_name'] ?? ''));
 
-    return $name !== '' ? $name : 'Fishpa Certificate';
+    return $name !== '' ? $name : 'Fishfa Certificate';
 }

@@ -86,7 +86,7 @@ include dirname(__DIR__) . '/include/main.php';
         </div>
         <div class="col-md-4">
           <label class="form-label" for="mailFromName">From Name</label>
-          <input type="text" class="form-control" name="mail_from_name" id="mailFromName" maxlength="150" value="<?php echo htmlspecialchars((string) ($setting['mail_from_name'] ?? ''), ENT_QUOTES, 'UTF-8'); ?>" placeholder="e.g. Fishpa Certificate">
+          <input type="text" class="form-control" name="mail_from_name" id="mailFromName" maxlength="150" value="<?php echo htmlspecialchars((string) ($setting['mail_from_name'] ?? ''), ENT_QUOTES, 'UTF-8'); ?>" placeholder="e.g. Fishfa Certificate">
         </div>
       </div>
 

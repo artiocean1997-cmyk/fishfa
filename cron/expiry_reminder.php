@@ -72,9 +72,9 @@ $recipients = [
 
 $fromAddress = trim((string) ($setting['mail_from_address'] ?? ''));
 $fromName = trim((string) ($setting['mail_from_name'] ?? ''));
-$projectName = trim((string) ($setting['project_name'] ?? 'Fishpa Certificate'));
+$projectName = trim((string) ($setting['project_name'] ?? 'Fishfa Certificate'));
 if ($fromName === '') {
-    $fromName = $projectName !== '' ? $projectName : 'Fishpa Certificate';
+    $fromName = $projectName !== '' ? $projectName : 'Fishfa Certificate';
 }
 if ($fromAddress === '' && !empty($setting['smtp_username'])) {
     $fromAddress = trim((string) $setting['smtp_username']);
@@ -174,7 +174,7 @@ $smtpPassword = (string) ($setting['smtp_password'] ?? '');
 $sentCount = 0;
 $errorMsg = '';
 $applyUrl = $base_url . 'certificate/index.php';
-$brandTitle = htmlspecialchars($projectName !== '' ? $projectName : 'Fishpa Certificate', ENT_QUOTES, 'UTF-8');
+$brandTitle = htmlspecialchars($projectName !== '' ? $projectName : 'Fishfa Certificate', ENT_QUOTES, 'UTF-8');
 
 foreach ($expiringCertificates as $cert) {
     $certId = (int) ($cert['id'] ?? 0);
