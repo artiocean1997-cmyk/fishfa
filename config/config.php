@@ -21,12 +21,12 @@ if ($isLocal) {
     define('DB_PASS', '');
     define('DB_DATABASE', 'fishpa_certificate');
 } else {
-    define('SITE_URL', 'https://newcrm.oceanhub.co.in/');
+    define('SITE_URL', 'https://fishfa.oceanhub.co.in/');
 
     define('DB_HOST', 'localhost');
-    define('DB_USER', 'jrosvllq_newcrm_26_09');      
-    define('DB_PASS', '9s4sreIC!zV4mfh_');  
-    define('DB_DATABASE', 'jrosvllq_newcrm_26_09');   
+    define('DB_USER', 'jrosvllq_fiShfa');
+    define('DB_PASS', 'EfAgAsjuJudB9WbX');
+    define('DB_DATABASE', 'jrosvllq_FishFa');
 }
 
 $base_url = SITE_URL;
