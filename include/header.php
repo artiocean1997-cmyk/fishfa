@@ -6,8 +6,9 @@
       </div>
     
       <div class="d-flex align-items-center gap-3">
-        <button id="theme-switcher" class="btn btn-icon btn-light rounded-circle">
-          <i data-lucide="moon" class="fs-20"></i>
+        <button id="theme-switcher" class="btn btn-icon btn-light rounded-circle" title="Toggle theme">
+          <i data-lucide="moon" class="fs-20 theme-icon-moon"></i>
+          <i data-lucide="sun" class="fs-20 theme-icon-sun"></i>
         </button>    
         <?php
         $headerProfileImg = basename((string) ($_SESSION['profile_img'] ?? ''));

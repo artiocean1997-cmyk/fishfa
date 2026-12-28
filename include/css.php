@@ -24,7 +24,7 @@ $activeLogoUrl = company_setting_active_logo_url();
   rel="stylesheet">
 <link rel="stylesheet" href="<?php echo $base_url; ?>assets/css/index.css">
 <link rel="stylesheet" href="<?php echo $base_url; ?>assets/css/app.css">
-<link rel="stylesheet" href="<?php echo $base_url; ?>assets/css/style.css?v=52">
+<link rel="stylesheet" href="<?php echo $base_url; ?>assets/css/style.css?v=54">
 <?php if (!empty($extra_css) && is_array($extra_css)): ?>
   <?php foreach ($extra_css as $cssFile): ?>
     <link rel="stylesheet" href="<?php echo $base_url . htmlspecialchars($cssFile); ?>">

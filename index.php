@@ -477,7 +477,7 @@ $statCardCol = count($statCards) % 3 === 0 ? 'col-sm-6 col-xl-4' : 'col-sm-6 col
             <h6 class="mb-0">Department Wise Employees</h6>
             <span class="badge text-bg-light border text-dark"><?php echo number_format($totalEmployees); ?> Total</span>
           </div>
-          <a href="<?php echo htmlspecialchars($base_url . 'employee/index.php', ENT_QUOTES, 'UTF-8'); ?>" class="fw-semibold text-decoration-none fs-14" style="color: #2e8599;">View Report</a>
+          <a href="<?php echo htmlspecialchars($base_url . 'employee/index.php', ENT_QUOTES, 'UTF-8'); ?>" class="fw-semibold text-decoration-none fs-14 dash-accent-teal">View Report</a>
         </div>
         <div class="card-body d-flex flex-column">
           <?php if (empty($empChartLabels)) { ?>
@@ -496,14 +496,14 @@ $statCardCol = count($statCards) % 3 === 0 ? 'col-sm-6 col-xl-4' : 'col-sm-6 col
                 <div class="rounded-3 p-2 px-3 h-100" style="background: linear-gradient(135deg, rgba(46,133,153,.12), rgba(46,133,153,.04));">
                   <div class="text-muted fs-12 fw-medium">Top Department</div>
                   <div class="fw-bold text-dark text-truncate" title="<?php echo htmlspecialchars($empTopLabel, ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($empTopLabel, ENT_QUOTES, 'UTF-8'); ?></div>
-                  <div class="fs-12" style="color: #2e8599;"><?php echo number_format($empTopCount); ?> employees</div>
+                  <div class="fs-12 dash-accent-teal"><?php echo number_format($empTopCount); ?> employees</div>
                 </div>
               </div>
               <div class="col-4">
                 <div class="rounded-3 p-2 px-3 h-100" style="background: linear-gradient(135deg, rgba(111,66,193,.12), rgba(111,66,193,.04));">
                   <div class="text-muted fs-12 fw-medium">Avg / Department</div>
                   <div class="fw-bold text-dark"><?php echo $empAvg; ?></div>
-                  <div class="fs-12" style="color: #6f42c1;"><?php echo number_format($empDeptCount); ?> departments</div>
+                  <div class="fs-12 dash-accent-violet"><?php echo number_format($empDeptCount); ?> departments</div>
                 </div>
               </div>
               <!-- <div class="col-4">
